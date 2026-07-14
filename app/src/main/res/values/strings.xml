@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Jarvis</string>
+    <string name="accessibility_service_description">Allows Jarvis to read on-screen elements and perform taps/clicks on your behalf so it can carry out voice commands like \"click settings\" or \"tap 500 900\".</string>
+</resources>
